@@ -53,7 +53,7 @@ function Chiffres() {
 function Offres() {
   const cartes = [
     { img: "/images/groupe-kids.webp", tag: "Primaire", nom: "SmartClub Kids", txt: "Maths et français : aide aux devoirs, fondamentaux, bonnes méthodes et confiance en soi.", prix: "dès 15 000 XPF", lien: "/accompagnements#kids" },
-    { img: "/images/concentration.webp", tag: "Collège & Lycée", nom: "SmartClub Collège & Lycée", txt: "Principalement en mathématiques : notions du programme, entraînement, préparation au DNB et au bac.", prix: "18 000 XPF", lien: "/accompagnements#college-lycee" },
+    { img: "/images/concentration.webp", tag: "Collège & Lycée", nom: "SmartClub Collège & Lycée", txt: "Principalement en mathématiques : notions du programme, entraînement, préparation au DNB et au bac. Créneau collège de 1h disponible.", prix: "dès 12 500 XPF", lien: "/accompagnements#college-lycee" },
   ];
   return (
     <section className="conteneur py-24">

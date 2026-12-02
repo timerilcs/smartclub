@@ -18,8 +18,11 @@ export default function Tarifs() {
   return (
     <>
       <EnTetePage image="/images/salle-verte.webp" couleur="lagon" sur="Tarifs & horaires" titre={<>Des tarifs <span className="surligne">clairs</span>, par période de 5 semaines.</>}
-        intro="Les séances durent 1h30 et suivent le calendrier scolaire. Pas de frais cachés." />
-      <section className="conteneur grid gap-8 py-20 lg:grid-cols-[1.3fr_1fr]">
+        intro="Des séances de 1h ou de 1h30 selon le créneau, au rythme du calendrier scolaire. Cours particuliers également disponibles." />
+      <div className="conteneur pt-10">
+        <p className="rounded-2xl bg-corail-clair p-6 text-center text-lg font-bold">Avantage famille : −15 % sur le deuxième enfant.</p>
+      </div>
+      <section className="conteneur grid items-start gap-8 py-20 lg:grid-cols-[1.3fr_1fr]">
         <div className="carte bg-corail-clair">
           <span className="etiquette">Primaire</span>
           <h2 className="mt-4 text-3xl font-bold">SmartClub Kids</h2>
@@ -42,15 +45,66 @@ export default function Tarifs() {
               <p className="mt-1 text-encre/60">par période de 5 semaines · 1 séance de 1h30 / semaine</p>
             </div>
           ))}
+          <div className="carte bg-lagon-clair">
+            <span className="etiquette">Mathématiques · Collège</span>
+            <h2 className="mt-4 text-3xl font-bold">Le créneau d’une heure</h2>
+            <p className="mt-5 font-display text-5xl font-extrabold">{xpf(12500)}</p>
+            <p className="mt-2 text-encre/70">par période de 5 semaines · 1 séance de 1h / semaine, le samedi</p>
+          </div>
+          <div className="carte">
+            <span className="etiquette">Individuel · 1–1</span>
+            <h2 className="mt-4 text-3xl font-bold">Cours particuliers</h2>
+            <p className="mt-5 font-display text-5xl font-extrabold">{xpf(5000)}<span className="font-sans text-xl"> / h</span></p>
+            <p className="mt-2 text-encre/70">Un accompagnement individuel, sur rendez-vous.</p>
+          </div>
           <Link to="/inscription" className="btn-corail w-full">Demander une inscription</Link>
         </div>
       </section>
       <section className="conteneur pb-10">
         <h2 className="mb-2 text-4xl font-bold">Horaires des groupes</h2>
-        <p className="mb-8 text-lg text-encre/70">Les créneaux ouverts pour la période en cours.</p>
+        <p className="mb-8 text-lg text-encre/70">Le planning hebdomadaire du club. Contactez-nous pour connaître les places disponibles.</p>
+        <PlanningHebdomadaire />
+        <div className="mt-6 rounded-2xl bg-corail-clair p-6">
+          <h3 className="text-2xl">Ramassage scolaire</h3>
+          <p className="mt-2 text-lg">Disponible le mercredi et le vendredi.</p>
+          <Link to="/contact" className="mt-3 inline-block font-bold underline decoration-encre/30 underline-offset-4">Nous contacter pour les modalités du ramassage</Link>
+        </div>
+        <h3 className="mb-4 mt-12 text-2xl">Groupes ouverts à l’inscription</h3>
         <ListeGroupes filtre={g => g.id_camp !== 3} vide="Les créneaux de la prochaine période seront bientôt publiés. Inscrivez-vous et nous vous proposerons l'horaire le plus adapté." />
       </section>
       <AppelAction />
     </>
   );
+}
+
+function PlanningHebdomadaire() {
+  const plannings = [
+    { titre: "Soutien scolaire & français", lignes: [
+      ["Lundi", "13h30–15h", "CE1 – 6ème"],
+      ["Lundi", "15h–16h30", "CE1 – 6ème"],
+      ["Mercredi", "13h30–15h", "CE1 – 6ème"],
+      ["Mercredi", "15h–16h30", "Français collège"],
+      ["Vendredi", "12h30–14h", "CE1 – 6ème"],
+      ["Vendredi", "14h–15h30", "Français collège"],
+    ] },
+    { titre: "Mathématiques", lignes: [
+      ["Mardi", "15h–16h30", "Terminale · spécialité mathématiques — nouveau créneau"],
+      ["Mercredi", "13h30–16h30", "Groupes collège et lycée"],
+      ["Jeudi", "16h30–18h", "Lycée"],
+      ["Vendredi", "12h30–15h30", "Deux groupes collège"],
+      ["Samedi", "8h–12h", "Collège (1h), puis deux groupes lycée"],
+    ] },
+  ];
+  return <div className="grid items-start gap-8 lg:grid-cols-2">
+    {plannings.map(planning => <div key={planning.titre} className="overflow-hidden rounded-3xl bg-white shadow-carte">
+      <h3 className="bg-encre px-6 py-5 text-2xl text-white">{planning.titre}</h3>
+      <ul className="divide-y divide-encre/10">
+        {planning.lignes.map(([jour, horaire, groupe]) => <li key={`${jour}-${horaire}`} className="px-6 py-4">
+          <div className="flex flex-wrap justify-between gap-x-4 gap-y-1 font-extrabold"><span>{jour}</span><span className="text-lagon-fonce">{horaire}</span></div>
+          <p className="mt-1 text-encre/70">{groupe}</p>
+        </li>)}
+      </ul>
+      {planning.titre === "Mathématiques" && <p className="bg-lagon-clair px-6 py-4 text-sm">Les plages indiquées regroupent plusieurs séances, sauf le jeudi. L’horaire de votre groupe est confirmé à l’inscription.</p>}
+    </div>)}
+  </div>;
 }

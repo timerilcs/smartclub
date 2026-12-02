@@ -13,7 +13,7 @@ const offres = [
     id: "college-lycee", etiquette: "Collège & Lycée", nom: "SmartClub Collège & Lycée", accent: "text-lagon-fonce", fond: "bg-lagon-clair",
     texte: "Principalement en mathématiques, pour consolider ses acquis et atteindre ses objectifs scolaires.",
     points: ["Explication et approfondissement des notions du programme", "Entraînement avec des exercices adaptés", "Préparation aux évaluations, au DNB et au baccalauréat", "Méthodes de travail et de raisonnement"],
-    detail: "Petits groupes · 1 séance de 1h30 par semaine",
+    detail: "Petits groupes · 1 séance de 1h30 par semaine · créneau collège de 1h également disponible le samedi",
   },
 ];
 
