@@ -1,9 +1,11 @@
+import { useUnivers } from "@/lib/univers";
 import { Link } from "react-router-dom";
 import { CalendarDays, Clock, MapPin } from "lucide-react";
 import { useGroupes, dateCourte, Groupe } from "@/lib/data";
 
 export function ListeGroupes({ filtre, vide }: { filtre: (g: Groupe) => boolean; vide: string }) {
   const { data, loading } = useGroupes();
+  const univers = useUnivers();
   const groupes = data.filter(filtre);
   if (loading) return <p className="text-encre/50">Chargement des créneaux…</p>;
   if (!groupes.length)
@@ -18,7 +20,7 @@ export function ListeGroupes({ filtre, vide }: { filtre: (g: Groupe) => boolean;
             {g.heure_debut && <span className="flex items-center gap-1.5"><Clock className="h-4 w-4" />{g.heure_debut}{g.heure_fin && ` – ${g.heure_fin}`}</span>}
             {g.lieu && <span className="flex items-center gap-1.5"><MapPin className="h-4 w-4" />{g.lieu}</span>}
           </div>
-          <Link to={`/inscription?groupe=${g.id_agenda}`} className="mt-auto self-start font-bold underline decoration-corail decoration-[3px] underline-offset-4">Réserver une place</Link>
+          <Link to={`${univers.lien("/inscription")}?groupe=${g.id_agenda}`} className="mt-auto self-start font-bold underline decoration-corail decoration-[3px] underline-offset-4">Réserver une place</Link>
         </div>
       ))}
     </div>

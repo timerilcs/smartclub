@@ -1,0 +1,895 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "App.tsx",
+      "file_type": "code",
+      "source_file": "site\\src\\App.tsx",
+      "source_location": "L1",
+      "id": "site_src_app_tsx",
+      "community": 6,
+      "norm_label": "app.tsx"
+    },
+    {
+      "label": "App()",
+      "file_type": "code",
+      "source_file": "site\\src\\App.tsx",
+      "source_location": "L12",
+      "id": "app_app",
+      "community": 6,
+      "norm_label": "app()"
+    },
+    {
+      "label": "main.tsx",
+      "file_type": "code",
+      "source_file": "site\\src\\main.tsx",
+      "source_location": "L1",
+      "id": "site_src_main_tsx",
+      "community": 13,
+      "norm_label": "main.tsx"
+    },
+    {
+      "label": "Blocs.tsx",
+      "file_type": "code",
+      "source_file": "site\\src\\components\\Blocs.tsx",
+      "source_location": "L1",
+      "id": "site_src_components_blocs_tsx",
+      "community": 14,
+      "norm_label": "blocs.tsx"
+    },
+    {
+      "label": "Envoi.tsx",
+      "file_type": "code",
+      "source_file": "site\\src\\components\\Envoi.tsx",
+      "source_location": "L1",
+      "id": "site_src_components_envoi_tsx",
+      "community": 2,
+      "norm_label": "envoi.tsx"
+    },
+    {
+      "label": "Merci()",
+      "file_type": "code",
+      "source_file": "site\\src\\components\\Envoi.tsx",
+      "source_location": "L2",
+      "id": "envoi_merci",
+      "community": 2,
+      "norm_label": "merci()"
+    },
+    {
+      "label": "Erreur()",
+      "file_type": "code",
+      "source_file": "site\\src\\components\\Envoi.tsx",
+      "source_location": "L11",
+      "id": "envoi_erreur",
+      "community": 2,
+      "norm_label": "erreur()"
+    },
+    {
+      "label": "Formes.tsx",
+      "file_type": "code",
+      "source_file": "site\\src\\components\\Formes.tsx",
+      "source_location": "L1",
+      "id": "site_src_components_formes_tsx",
+      "community": 1,
+      "norm_label": "formes.tsx"
+    },
+    {
+      "label": "Plus()",
+      "file_type": "code",
+      "source_file": "site\\src\\components\\Formes.tsx",
+      "source_location": "L3",
+      "id": "formes_plus",
+      "community": 1,
+      "norm_label": "plus()"
+    },
+    {
+      "label": "Triangle()",
+      "file_type": "code",
+      "source_file": "site\\src\\components\\Formes.tsx",
+      "source_location": "L8",
+      "id": "formes_triangle",
+      "community": 1,
+      "norm_label": "triangle()"
+    },
+    {
+      "label": "Cercle()",
+      "file_type": "code",
+      "source_file": "site\\src\\components\\Formes.tsx",
+      "source_location": "L13",
+      "id": "formes_cercle",
+      "community": 1,
+      "norm_label": "cercle()"
+    },
+    {
+      "label": "Pi()",
+      "file_type": "code",
+      "source_file": "site\\src\\components\\Formes.tsx",
+      "source_location": "L18",
+      "id": "formes_pi",
+      "community": 1,
+      "norm_label": "pi()"
+    },
+    {
+      "label": "Tapa()",
+      "file_type": "code",
+      "source_file": "site\\src\\components\\Formes.tsx",
+      "source_location": "L22",
+      "id": "formes_tapa",
+      "community": 1,
+      "norm_label": "tapa()"
+    },
+    {
+      "label": "Souligne()",
+      "file_type": "code",
+      "source_file": "site\\src\\components\\Formes.tsx",
+      "source_location": "L33",
+      "id": "formes_souligne",
+      "community": 1,
+      "norm_label": "souligne()"
+    },
+    {
+      "label": "Groupes.tsx",
+      "file_type": "code",
+      "source_file": "site\\src\\components\\Groupes.tsx",
+      "source_location": "L1",
+      "id": "site_src_components_groupes_tsx",
+      "community": 3,
+      "norm_label": "groupes.tsx"
+    },
+    {
+      "label": "ListeGroupes()",
+      "file_type": "code",
+      "source_file": "site\\src\\components\\Groupes.tsx",
+      "source_location": "L5",
+      "id": "groupes_listegroupes",
+      "community": 3,
+      "norm_label": "listegroupes()"
+    },
+    {
+      "label": "Layout.tsx",
+      "file_type": "code",
+      "source_file": "site\\src\\components\\Layout.tsx",
+      "source_location": "L1",
+      "id": "site_src_components_layout_tsx",
+      "community": 15,
+      "norm_label": "layout.tsx"
+    },
+    {
+      "label": "Logo.tsx",
+      "file_type": "code",
+      "source_file": "site\\src\\components\\Logo.tsx",
+      "source_location": "L1",
+      "id": "site_src_components_logo_tsx",
+      "community": 7,
+      "norm_label": "logo.tsx"
+    },
+    {
+      "label": "Logo()",
+      "file_type": "code",
+      "source_file": "site\\src\\components\\Logo.tsx",
+      "source_location": "L1",
+      "id": "logo_logo",
+      "community": 7,
+      "norm_label": "logo()"
+    },
+    {
+      "label": "Titre.tsx",
+      "file_type": "code",
+      "source_file": "site\\src\\components\\Titre.tsx",
+      "source_location": "L1",
+      "id": "site_src_components_titre_tsx",
+      "community": 8,
+      "norm_label": "titre.tsx"
+    },
+    {
+      "label": "Titre()",
+      "file_type": "code",
+      "source_file": "site\\src\\components\\Titre.tsx",
+      "source_location": "L1",
+      "id": "titre_titre",
+      "community": 8,
+      "norm_label": "titre()"
+    },
+    {
+      "label": "data.ts",
+      "file_type": "code",
+      "source_file": "site\\src\\lib\\data.ts",
+      "source_location": "L1",
+      "id": "site_src_lib_data_ts",
+      "community": 0,
+      "norm_label": "data.ts"
+    },
+    {
+      "label": "useTable()",
+      "file_type": "code",
+      "source_file": "site\\src\\lib\\data.ts",
+      "source_location": "L15",
+      "id": "data_usetable",
+      "community": 0,
+      "norm_label": "usetable()"
+    },
+    {
+      "label": "useFormules()",
+      "file_type": "code",
+      "source_file": "site\\src\\lib\\data.ts",
+      "source_location": "L27",
+      "id": "data_useformules",
+      "community": 0,
+      "norm_label": "useformules()"
+    },
+    {
+      "label": "useGroupes()",
+      "file_type": "code",
+      "source_file": "site\\src\\lib\\data.ts",
+      "source_location": "L28",
+      "id": "data_usegroupes",
+      "community": 3,
+      "norm_label": "usegroupes()"
+    },
+    {
+      "label": "useForfaits()",
+      "file_type": "code",
+      "source_file": "site\\src\\lib\\data.ts",
+      "source_location": "L30",
+      "id": "data_useforfaits",
+      "community": 0,
+      "norm_label": "useforfaits()"
+    },
+    {
+      "label": "useAvis()",
+      "file_type": "code",
+      "source_file": "site\\src\\lib\\data.ts",
+      "source_location": "L31",
+      "id": "data_useavis",
+      "community": 0,
+      "norm_label": "useavis()"
+    },
+    {
+      "label": "useFaq()",
+      "file_type": "code",
+      "source_file": "site\\src\\lib\\data.ts",
+      "source_location": "L33",
+      "id": "data_usefaq",
+      "community": 0,
+      "norm_label": "usefaq()"
+    },
+    {
+      "label": "useMedia()",
+      "file_type": "code",
+      "source_file": "site\\src\\lib\\data.ts",
+      "source_location": "L34",
+      "id": "data_usemedia",
+      "community": 0,
+      "norm_label": "usemedia()"
+    },
+    {
+      "label": "xpf()",
+      "file_type": "code",
+      "source_file": "site\\src\\lib\\data.ts",
+      "source_location": "L37",
+      "id": "data_xpf",
+      "community": 0,
+      "norm_label": "xpf()"
+    },
+    {
+      "label": "dateCourte()",
+      "file_type": "code",
+      "source_file": "site\\src\\lib\\data.ts",
+      "source_location": "L38",
+      "id": "data_datecourte",
+      "community": 0,
+      "norm_label": "datecourte()"
+    },
+    {
+      "label": "trackPage()",
+      "file_type": "code",
+      "source_file": "site\\src\\lib\\data.ts",
+      "source_location": "L41",
+      "id": "data_trackpage",
+      "community": 0,
+      "norm_label": "trackpage()"
+    },
+    {
+      "label": "supabase.ts",
+      "file_type": "code",
+      "source_file": "site\\src\\lib\\supabase.ts",
+      "source_location": "L1",
+      "id": "site_src_lib_supabase_ts",
+      "community": 16,
+      "norm_label": "supabase.ts"
+    },
+    {
+      "label": "Accompagnements.tsx",
+      "file_type": "code",
+      "source_file": "site\\src\\pages\\Accompagnements.tsx",
+      "source_location": "L1",
+      "id": "site_src_pages_accompagnements_tsx",
+      "community": 17,
+      "norm_label": "accompagnements.tsx"
+    },
+    {
+      "label": "Accueil.tsx",
+      "file_type": "code",
+      "source_file": "site\\src\\pages\\Accueil.tsx",
+      "source_location": "L1",
+      "id": "site_src_pages_accueil_tsx",
+      "community": 9,
+      "norm_label": "accueil.tsx"
+    },
+    {
+      "label": "Hero()",
+      "file_type": "code",
+      "source_file": "site\\src\\pages\\Accueil.tsx",
+      "source_location": "L6",
+      "id": "accueil_hero",
+      "community": 9,
+      "norm_label": "hero()"
+    },
+    {
+      "label": "Avis.tsx",
+      "file_type": "code",
+      "source_file": "site\\src\\pages\\Avis.tsx",
+      "source_location": "L1",
+      "id": "site_src_pages_avis_tsx",
+      "community": 10,
+      "norm_label": "avis.tsx"
+    },
+    {
+      "label": "envoyer()",
+      "file_type": "code",
+      "source_file": "site\\src\\pages\\Avis.tsx",
+      "source_location": "L14",
+      "id": "avis_envoyer",
+      "community": 10,
+      "norm_label": "envoyer()"
+    },
+    {
+      "label": "Contact.tsx",
+      "file_type": "code",
+      "source_file": "site\\src\\pages\\Contact.tsx",
+      "source_location": "L1",
+      "id": "site_src_pages_contact_tsx",
+      "community": 4,
+      "norm_label": "contact.tsx"
+    },
+    {
+      "label": "champ()",
+      "file_type": "code",
+      "source_file": "site\\src\\pages\\Contact.tsx",
+      "source_location": "L11",
+      "id": "contact_champ",
+      "community": 4,
+      "norm_label": "champ()"
+    },
+    {
+      "label": "envoyer()",
+      "file_type": "code",
+      "source_file": "site\\src\\pages\\Contact.tsx",
+      "source_location": "L13",
+      "id": "contact_envoyer",
+      "community": 4,
+      "norm_label": "envoyer()"
+    },
+    {
+      "label": "Inscription.tsx",
+      "file_type": "code",
+      "source_file": "site\\src\\pages\\Inscription.tsx",
+      "source_location": "L1",
+      "id": "site_src_pages_inscription_tsx",
+      "community": 5,
+      "norm_label": "inscription.tsx"
+    },
+    {
+      "label": "set()",
+      "file_type": "code",
+      "source_file": "site\\src\\pages\\Inscription.tsx",
+      "source_location": "L28",
+      "id": "inscription_set",
+      "community": 5,
+      "norm_label": "set()"
+    },
+    {
+      "label": "envoyer()",
+      "file_type": "code",
+      "source_file": "site\\src\\pages\\Inscription.tsx",
+      "source_location": "L36",
+      "id": "inscription_envoyer",
+      "community": 5,
+      "norm_label": "envoyer()"
+    },
+    {
+      "label": "Introuvable.tsx",
+      "file_type": "code",
+      "source_file": "site\\src\\pages\\Introuvable.tsx",
+      "source_location": "L1",
+      "id": "site_src_pages_introuvable_tsx",
+      "community": 11,
+      "norm_label": "introuvable.tsx"
+    },
+    {
+      "label": "Introuvable()",
+      "file_type": "code",
+      "source_file": "site\\src\\pages\\Introuvable.tsx",
+      "source_location": "L2",
+      "id": "introuvable_introuvable",
+      "community": 11,
+      "norm_label": "introuvable()"
+    },
+    {
+      "label": "Stages.tsx",
+      "file_type": "code",
+      "source_file": "site\\src\\pages\\Stages.tsx",
+      "source_location": "L1",
+      "id": "site_src_pages_stages_tsx",
+      "community": 12,
+      "norm_label": "stages.tsx"
+    },
+    {
+      "label": "Stages()",
+      "file_type": "code",
+      "source_file": "site\\src\\pages\\Stages.tsx",
+      "source_location": "L12",
+      "id": "stages_stages",
+      "community": 12,
+      "norm_label": "stages()"
+    },
+    {
+      "label": "Tarifs.tsx",
+      "file_type": "code",
+      "source_file": "site\\src\\pages\\Tarifs.tsx",
+      "source_location": "L1",
+      "id": "site_src_pages_tarifs_tsx",
+      "community": 18,
+      "norm_label": "tarifs.tsx"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "site\\src\\App.tsx",
+      "source_location": "L12",
+      "weight": 1.0,
+      "_src": "site_src_app_tsx",
+      "_tgt": "app_app",
+      "source": "site_src_app_tsx",
+      "target": "app_app",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "site\\src\\components\\Envoi.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_src": "site_src_components_envoi_tsx",
+      "_tgt": "envoi_merci",
+      "source": "site_src_components_envoi_tsx",
+      "target": "envoi_merci",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "site\\src\\components\\Envoi.tsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "_src": "site_src_components_envoi_tsx",
+      "_tgt": "envoi_erreur",
+      "source": "site_src_components_envoi_tsx",
+      "target": "envoi_erreur",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "site\\src\\components\\Formes.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_src": "site_src_components_formes_tsx",
+      "_tgt": "formes_plus",
+      "source": "site_src_components_formes_tsx",
+      "target": "formes_plus",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "site\\src\\components\\Formes.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_src": "site_src_components_formes_tsx",
+      "_tgt": "formes_triangle",
+      "source": "site_src_components_formes_tsx",
+      "target": "formes_triangle",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "site\\src\\components\\Formes.tsx",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_src": "site_src_components_formes_tsx",
+      "_tgt": "formes_cercle",
+      "source": "site_src_components_formes_tsx",
+      "target": "formes_cercle",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "site\\src\\components\\Formes.tsx",
+      "source_location": "L18",
+      "weight": 1.0,
+      "_src": "site_src_components_formes_tsx",
+      "_tgt": "formes_pi",
+      "source": "site_src_components_formes_tsx",
+      "target": "formes_pi",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "site\\src\\components\\Formes.tsx",
+      "source_location": "L22",
+      "weight": 1.0,
+      "_src": "site_src_components_formes_tsx",
+      "_tgt": "formes_tapa",
+      "source": "site_src_components_formes_tsx",
+      "target": "formes_tapa",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "site\\src\\components\\Formes.tsx",
+      "source_location": "L33",
+      "weight": 1.0,
+      "_src": "site_src_components_formes_tsx",
+      "_tgt": "formes_souligne",
+      "source": "site_src_components_formes_tsx",
+      "target": "formes_souligne",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "site\\src\\components\\Groupes.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_src": "site_src_components_groupes_tsx",
+      "_tgt": "groupes_listegroupes",
+      "source": "site_src_components_groupes_tsx",
+      "target": "groupes_listegroupes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "site\\src\\components\\Groupes.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "_src": "groupes_listegroupes",
+      "_tgt": "data_usegroupes",
+      "source": "groupes_listegroupes",
+      "target": "data_usegroupes"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "site\\src\\components\\Logo.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_src": "site_src_components_logo_tsx",
+      "_tgt": "logo_logo",
+      "source": "site_src_components_logo_tsx",
+      "target": "logo_logo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "site\\src\\components\\Titre.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_src": "site_src_components_titre_tsx",
+      "_tgt": "titre_titre",
+      "source": "site_src_components_titre_tsx",
+      "target": "titre_titre",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "site\\src\\lib\\data.ts",
+      "source_location": "L15",
+      "weight": 1.0,
+      "_src": "site_src_lib_data_ts",
+      "_tgt": "data_usetable",
+      "source": "site_src_lib_data_ts",
+      "target": "data_usetable",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "site\\src\\lib\\data.ts",
+      "source_location": "L27",
+      "weight": 1.0,
+      "_src": "site_src_lib_data_ts",
+      "_tgt": "data_useformules",
+      "source": "site_src_lib_data_ts",
+      "target": "data_useformules",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "site\\src\\lib\\data.ts",
+      "source_location": "L28",
+      "weight": 1.0,
+      "_src": "site_src_lib_data_ts",
+      "_tgt": "data_usegroupes",
+      "source": "site_src_lib_data_ts",
+      "target": "data_usegroupes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "site\\src\\lib\\data.ts",
+      "source_location": "L30",
+      "weight": 1.0,
+      "_src": "site_src_lib_data_ts",
+      "_tgt": "data_useforfaits",
+      "source": "site_src_lib_data_ts",
+      "target": "data_useforfaits",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "site\\src\\lib\\data.ts",
+      "source_location": "L31",
+      "weight": 1.0,
+      "_src": "site_src_lib_data_ts",
+      "_tgt": "data_useavis",
+      "source": "site_src_lib_data_ts",
+      "target": "data_useavis",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "site\\src\\lib\\data.ts",
+      "source_location": "L33",
+      "weight": 1.0,
+      "_src": "site_src_lib_data_ts",
+      "_tgt": "data_usefaq",
+      "source": "site_src_lib_data_ts",
+      "target": "data_usefaq",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "site\\src\\lib\\data.ts",
+      "source_location": "L34",
+      "weight": 1.0,
+      "_src": "site_src_lib_data_ts",
+      "_tgt": "data_usemedia",
+      "source": "site_src_lib_data_ts",
+      "target": "data_usemedia",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "site\\src\\lib\\data.ts",
+      "source_location": "L37",
+      "weight": 1.0,
+      "_src": "site_src_lib_data_ts",
+      "_tgt": "data_xpf",
+      "source": "site_src_lib_data_ts",
+      "target": "data_xpf",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "site\\src\\lib\\data.ts",
+      "source_location": "L38",
+      "weight": 1.0,
+      "_src": "site_src_lib_data_ts",
+      "_tgt": "data_datecourte",
+      "source": "site_src_lib_data_ts",
+      "target": "data_datecourte",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "site\\src\\lib\\data.ts",
+      "source_location": "L41",
+      "weight": 1.0,
+      "_src": "site_src_lib_data_ts",
+      "_tgt": "data_trackpage",
+      "source": "site_src_lib_data_ts",
+      "target": "data_trackpage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "site\\src\\lib\\data.ts",
+      "source_location": "L27",
+      "weight": 1.0,
+      "_src": "data_useformules",
+      "_tgt": "data_usetable",
+      "source": "data_usetable",
+      "target": "data_useformules",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "site\\src\\lib\\data.ts",
+      "source_location": "L29",
+      "weight": 1.0,
+      "_src": "data_usegroupes",
+      "_tgt": "data_usetable",
+      "source": "data_usetable",
+      "target": "data_usegroupes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "site\\src\\lib\\data.ts",
+      "source_location": "L30",
+      "weight": 1.0,
+      "_src": "data_useforfaits",
+      "_tgt": "data_usetable",
+      "source": "data_usetable",
+      "target": "data_useforfaits",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "site\\src\\lib\\data.ts",
+      "source_location": "L32",
+      "weight": 1.0,
+      "_src": "data_useavis",
+      "_tgt": "data_usetable",
+      "source": "data_usetable",
+      "target": "data_useavis",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "site\\src\\lib\\data.ts",
+      "source_location": "L33",
+      "weight": 1.0,
+      "_src": "data_usefaq",
+      "_tgt": "data_usetable",
+      "source": "data_usetable",
+      "target": "data_usefaq",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "site\\src\\lib\\data.ts",
+      "source_location": "L35",
+      "weight": 1.0,
+      "_src": "data_usemedia",
+      "_tgt": "data_usetable",
+      "source": "data_usetable",
+      "target": "data_usemedia",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "site\\src\\pages\\Accueil.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "_src": "site_src_pages_accueil_tsx",
+      "_tgt": "accueil_hero",
+      "source": "site_src_pages_accueil_tsx",
+      "target": "accueil_hero",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "site\\src\\pages\\Avis.tsx",
+      "source_location": "L14",
+      "weight": 1.0,
+      "_src": "site_src_pages_avis_tsx",
+      "_tgt": "avis_envoyer",
+      "source": "site_src_pages_avis_tsx",
+      "target": "avis_envoyer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "site\\src\\pages\\Contact.tsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "_src": "site_src_pages_contact_tsx",
+      "_tgt": "contact_champ",
+      "source": "site_src_pages_contact_tsx",
+      "target": "contact_champ",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "site\\src\\pages\\Contact.tsx",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_src": "site_src_pages_contact_tsx",
+      "_tgt": "contact_envoyer",
+      "source": "site_src_pages_contact_tsx",
+      "target": "contact_envoyer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "site\\src\\pages\\Inscription.tsx",
+      "source_location": "L28",
+      "weight": 1.0,
+      "_src": "site_src_pages_inscription_tsx",
+      "_tgt": "inscription_set",
+      "source": "site_src_pages_inscription_tsx",
+      "target": "inscription_set",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "site\\src\\pages\\Inscription.tsx",
+      "source_location": "L36",
+      "weight": 1.0,
+      "_src": "site_src_pages_inscription_tsx",
+      "_tgt": "inscription_envoyer",
+      "source": "site_src_pages_inscription_tsx",
+      "target": "inscription_envoyer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "site\\src\\pages\\Introuvable.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_src": "site_src_pages_introuvable_tsx",
+      "_tgt": "introuvable_introuvable",
+      "source": "site_src_pages_introuvable_tsx",
+      "target": "introuvable_introuvable",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "site\\src\\pages\\Stages.tsx",
+      "source_location": "L12",
+      "weight": 1.0,
+      "_src": "site_src_pages_stages_tsx",
+      "_tgt": "stages_stages",
+      "source": "site_src_pages_stages_tsx",
+      "target": "stages_stages",
+      "confidence_score": 1.0
+    }
+  ],
+  "hyperedges": []
+}

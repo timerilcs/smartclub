@@ -5,6 +5,8 @@ import { Merci, Erreur } from "@/components/Envoi";
 import { supabase } from "@/lib/supabase";
 import { useForfaits, useGroupes, xpf, dateCourte } from "@/lib/data";
 
+import { useUnivers } from "@/lib/univers";
+
 const FORMULES = [
   { id: 1, nom: "SmartClub Kids", sous: "Primaire · maths & français", couleur: "peer-checked:bg-corail-clair" },
   { id: 2, nom: "Collège & Lycée", sous: "Mathématiques", couleur: "peer-checked:bg-lagon-clair" },
@@ -15,11 +17,12 @@ const CONNU = ["Bouche à oreille", "Facebook / Instagram", "Google", "École / 
 
 export default function Inscription() {
   const [params] = useSearchParams();
+  const univers = useUnivers();
   const { data: groupes } = useGroupes();
   const { data: forfaits } = useForfaits();
   const groupeInitial = Number(params.get("groupe")) || null;
   const [f, setF] = useState({
-    formule: Number(params.get("formule")) || 0, id_forfait: "", id_agenda: groupeInitial ? String(groupeInitial) : "",
+    formule: groupeInitial ? 0 : Number(params.get("formule")) || univers.formule, id_forfait: "", id_agenda: groupeInitial ? String(groupeInitial) : "",
     prenom: "", nom: "", date_naissance: "", classe: "",
     legal_prenom: "", legal_nom: "", email: "", telephone: "", ville: "",
     comment_connu: "", consent_image: false, remarque: "", rgpd: false,
@@ -67,7 +70,7 @@ export default function Inscription() {
             <fieldset>
               <legend className="mb-4 font-display text-3xl font-bold">1. La formule</legend>
               <div className="grid gap-4 sm:grid-cols-3">
-                {FORMULES.map(o => (
+                {FORMULES.filter(o => !univers.actif || o.id === univers.formule || o.id === 3).map(o => (
                   <label key={o.id} className="cursor-pointer">
                     <input type="radio" name="formule" className="peer sr-only" checked={formule === o.id}
                       onChange={() => setF(v => ({ ...v, formule: o.id, id_agenda: "", id_forfait: "" }))} />

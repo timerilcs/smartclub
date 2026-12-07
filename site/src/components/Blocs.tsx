@@ -1,3 +1,4 @@
+import { useUnivers } from "@/lib/univers";
 import { Link } from "react-router-dom";
 import { ArrowRight, Star, Plus as PlusIcone, Play } from "lucide-react";
 import { useState } from "react";
@@ -29,6 +30,7 @@ export function FondImage({ image, children, className = "", voile = "bg-encre/6
 }
 
 export function AvisApercu({ max = 3 }: { max?: number }) {
+  const univers = useUnivers();
   const { data } = useAvis();
   if (!data.length) return null;
   return (
@@ -43,7 +45,7 @@ export function AvisApercu({ max = 3 }: { max?: number }) {
           </figure>
         ))}
       </div>
-      <div className="mt-12 text-center"><Link to="/avis" className="btn-ligne">Tous les avis <ArrowRight className="h-4 w-4" /></Link></div>
+      <div className="mt-12 text-center"><Link to={univers.lien("/avis")} className="btn-ligne">Tous les avis <ArrowRight className="h-4 w-4" /></Link></div>
     </section>
   );
 }
@@ -94,14 +96,15 @@ export function Video({ id = YOUTUBE_ID }: { id?: string }) {
 }
 
 export function AppelAction({ titre = "Prêt à reprendre confiance ?", texte = "Une question, une inscription ? On vous répond rapidement pour trouver le groupe adapté." }) {
+  const univers = useUnivers();
   return (
     <div className="conteneur py-10">
       <FondImage image="/images/groupe-selfie.webp" voile="bg-encre/65" className="rounded-3xl px-8 py-20 text-center sm:px-16">
         <h2 className="mx-auto max-w-2xl text-4xl sm:text-5xl">{titre}</h2>
         <p className="mx-auto mt-4 max-w-xl text-lg text-white/80">{texte}</p>
         <div className="mt-8 flex flex-wrap justify-center gap-3">
-          <Link to="/inscription" className="btn-blanc">Inscrire mon enfant <ArrowRight className="h-4 w-4" /></Link>
-          <Link to="/contact" className="btn-verre">Poser une question</Link>
+          <Link to={univers.lien("/inscription")} className="btn-blanc">Inscrire mon enfant <ArrowRight className="h-4 w-4" /></Link>
+          <Link to={univers.lien("/contact")} className="btn-verre">Poser une question</Link>
         </div>
       </FondImage>
     </div>
@@ -109,8 +112,9 @@ export function AppelAction({ titre = "Prêt à reprendre confiance ?", texte = 
 }
 
 export function EnTetePage({ sur, titre, intro, image = "/images/salle-groupe.webp" }: { sur: string; titre: React.ReactNode; intro: string; couleur?: string; image?: string }) {
+  const univers = useUnivers();
   return (
-    <FondImage image={image} voile="bg-gradient-to-br from-encre/90 via-encre/70 to-lagon/60" className="pb-24 pt-40 sm:pt-48">
+    <FondImage image={image} voile={univers.kids ? "bg-gradient-to-br from-[#10332f]/95 via-[#20524b]/80 to-[#287865]/60" : "bg-gradient-to-br from-encre/90 via-encre/70 to-lagon/60"} className="pb-24 pt-40 sm:pt-48">
       <div className="conteneur apparait">
         <p className="surtitre !text-corail">{sur}</p>
         <h1 className="mt-3 max-w-3xl text-5xl leading-[1.05] sm:text-6xl [&_.surligne]:text-corail">{titre}</h1>

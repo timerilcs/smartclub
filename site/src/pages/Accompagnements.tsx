@@ -1,6 +1,9 @@
-import { Link } from "react-router-dom";
+import { Link, Navigate, useLocation } from "react-router-dom";
 import { Check, ArrowRight } from "lucide-react";
 import { EnTetePage, AppelAction, FaqBloc } from "@/components/Blocs";
+
+import { useUnivers } from "@/lib/univers";
+import { Methode, Valeurs } from "./Accueil";
 
 const offres = [
   {
@@ -18,15 +21,19 @@ const offres = [
 ];
 
 export default function Accompagnements() {
+  const univers = useUnivers();
+  const { hash } = useLocation();
+  if (!univers.actif && (hash === "#kids" || hash === "#college-lycee")) return <Navigate to={`/${hash.slice(1)}`} replace />;
+  const selection = univers.actif ? offres.filter(o => o.id === (univers.kids ? "kids" : "college-lycee")) : offres;
   return (
     <>
-      <EnTetePage image="/images/salle-groupe.webp" sur="Nos accompagnements" titre={<>Un suivi <span className="surligne">sur mesure</span>, la force du groupe en plus.</>}
+      <EnTetePage image={univers.kids ? "/images/groupe-kids.webp" : "/images/sourires-table-etude.png"} sur={univers.actif ? univers.nom : "Nos accompagnements"} titre={univers.actif ? (univers.kids ? <>Apprendre avec plaisir,<br />grandir en confiance.</> : <>Comprendre aujourd’hui,<br />réussir demain.</>) : <>Un suivi sur mesure, la force du groupe en plus.</>}
         intro="En petits groupes de 3 à 5 élèves, chacun avance à son rythme tout en profitant de la dynamique collective." />
       <section className="conteneur space-y-14 py-20">
-        {offres.map(({ id, etiquette, nom, accent, fond, texte, points, detail }, i) => (
+        {selection.map(({ id, etiquette, nom, accent, fond, texte, points, detail }, i) => (
           <article id={id} key={id} className={`grid scroll-mt-28 items-center gap-10 lg:grid-cols-2 ${i % 2 ? "lg:[&>*:first-child]:order-2" : ""}`}>
             <div className="aspect-[5/4] overflow-hidden rounded-2xl">
-              <img src={i === 0 ? "/images/groupe-kids.webp" : "/images/groupe-table.webp"} alt={nom} loading="lazy" className="h-full w-full object-cover" />
+              <img src={id === "kids" ? "/images/groupe-kids.webp" : "/images/groupe-table.webp"} alt={nom} loading="lazy" className="h-full w-full object-cover" />
             </div>
             <div>
               <span className="etiquette">{etiquette}</span>
@@ -39,13 +46,14 @@ export default function Accompagnements() {
               </ul>
               <p className="mt-6 text-sm font-semibold uppercase tracking-wider text-encre/55">{detail}</p>
               <div className="mt-6 flex flex-wrap gap-3">
-                <Link to={`/inscription?formule=${i + 1}`} className="btn-primaire">S'inscrire <ArrowRight className="h-4 w-4" /></Link>
-                <Link to="/tarifs" className="btn-ligne">Voir les tarifs</Link>
+                <Link to={`${univers.lien("/inscription")}?formule=${id === "kids" ? 1 : 2}`} className="btn-primaire">S'inscrire <ArrowRight className="h-4 w-4" /></Link>
+                <Link to={univers.lien("/tarifs")} className="btn-ligne">Voir les tarifs</Link>
               </div>
             </div>
           </article>
         ))}
       </section>
+      {univers.actif && <><Methode /><Valeurs /></>}
       <FaqBloc />
       <AppelAction />
     </>

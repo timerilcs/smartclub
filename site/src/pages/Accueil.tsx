@@ -78,7 +78,7 @@ function Offres() {
   );
 }
 
-function Methode() {
+export function Methode() {
   const etapes = [
     { i: Lightbulb, t: "Comprendre", d: "On identifie ce qui bloque vraiment, plutôt que de refaire l'exercice à la place de l'élève." },
     { i: Compass, t: "Méthode", d: "Organisation, raisonnement, façon d'apprendre une leçon : des outils qui servent toute l'année." },
@@ -105,7 +105,7 @@ function Methode() {
   );
 }
 
-function Valeurs() {
+export function Valeurs() {
   const v = [
     { i: Heart, t: "Bienveillance", d: "Chaque élève se sent écouté et encouragé.", c: "text-lagon" },
     { i: ShieldCheck, t: "Exigence", d: "Un enseignement sérieux, structuré et de qualité.", c: "text-lagon" },

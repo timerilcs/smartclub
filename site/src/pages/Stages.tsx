@@ -1,6 +1,7 @@
 import { RefreshCw, BookOpenCheck, GraduationCap, Rocket } from "lucide-react";
 import { EnTetePage, AppelAction } from "@/components/Blocs";
 import { ListeGroupes } from "@/components/Groupes";
+import { useUnivers } from "@/lib/univers";
 
 const types = [
   { i: RefreshCw, t: "Remise à niveau", d: "Reprendre les bases qui manquent, sereinement." },
@@ -10,12 +11,13 @@ const types = [
 ];
 
 export default function Stages() {
+  const univers = useUnivers();
   return (
     <>
       <EnTetePage image="/images/salle-large.webp" couleur="corail" sur="Pendant les vacances" titre={<>Les stages <span className="surligne">SmartClub</span></>}
         intro="En complément du suivi régulier, des stages intensifs pendant les vacances scolaires pour repartir du bon pied." />
       <section className="conteneur grid gap-6 py-20 sm:grid-cols-2 lg:grid-cols-4">
-        {types.map(({ i: I, t, d }) => (
+        {types.filter(t => !univers.kids || t.t !== "Préparation aux examens").map(({ i: I, t, d }) => (
           <div key={t} className="carte carte-hover">
             <I className="h-9 w-9 text-lagon" />
             <h2 className="mt-5 font-sans text-xl font-bold">{t}</h2>
