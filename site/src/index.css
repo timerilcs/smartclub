@@ -31,29 +31,27 @@
 @keyframes apparait { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
 .apparait { animation: apparait .7s cubic-bezier(.2,.7,.2,1) both; }
 .flotte { animation: none; }
-.choix-univers { min-height: 100vh; padding: 145px 0 45px; color: white; background: radial-gradient(ellipse at top, #13557d, #042544 70%); }
-.choix-intro { max-width: 760px; margin: 0 auto 36px; text-align: center; }
-.choix-intro h1 { margin: 14px 0 16px; font-size: clamp(36px, 4.5vw, 60px); line-height: 1.06; }
-.choix-intro h1 span { color: #ffcc00; }
-.choix-intro > p:last-child { font-size: 18px; color: #dbeafb; }
-.univers-portes { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
-.univers-porte { position: relative; display: flex; align-items: flex-end; min-height: 500px; overflow: hidden; isolation: isolate; border-radius: 32px; border: 1px solid #ffffff40; transition: transform .25s, box-shadow .25s; }
-.univers-porte > img { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; object-position: 65% top; transition: transform .5s; }
-.univers-porte::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(transparent 10%, #10332f80 35%, #10332f 83%); }
-.porte-ados::after { background: linear-gradient(transparent 10%, #092b5880 35%, #092b58 83%); }
-.univers-porte:hover { transform: translateY(-5px); box-shadow: 0 20px 50px #0003; }
-.univers-porte:hover > img { transform: scale(1.035); }
-.univers-porte:focus-visible { outline: 4px solid #ffcc00; outline-offset: 5px; }
-.porte-contenu { padding: 32px; width: 100%; }
-.porte-repere { display: flex; align-items: center; gap: 8px; font-weight: 800; font-size: 14px; color: #ffdc65; }
+.layout-portail .header-portail { position: relative; background: #062746; border: 0; }
+.layout-portail .header-portail > .conteneur { max-width: none; height: 80px; padding-inline: clamp(24px, 4vw, 72px); }
+.layout-portail .header-inscription { border-radius: 4px; }
+.choix-univers { background: #082d51; }
+.univers-portes { display: grid; grid-template-columns: 1fr 1fr; min-height: calc(100svh - 80px); }
+.univers-porte { position: relative; display: flex; align-items: center; overflow: hidden; isolation: isolate; padding: clamp(40px, 6vw, 100px); color: #082d51; background: #ffce32; }
+.porte-ados { background: #0b3c65; color: white; }
+.univers-porte > img { position: absolute; inset: 0; z-index: -1; width: 100%; height: 100%; object-fit: cover; object-position: 65% center; opacity: .12; filter: grayscale(1); }
+.porte-ados > img { opacity: .17; }
+.univers-porte:focus-visible { outline: 5px solid white; outline-offset: -8px; }
+.porte-contenu { width: 100%; max-width: 540px; margin: auto; }
+.porte-repere { display: flex; align-items: center; gap: 9px; font-weight: 800; font-size: 14px; letter-spacing: .06em; text-transform: uppercase; }
 .porte-repere svg { width: 21px; }
-.porte-contenu h2 { margin: 14px 0; font-size: clamp(30px, 3vw, 42px); line-height: 1.05; }
-.porte-contenu h2 span { display: block; color: #ffdc65; }
-.porte-ados h2 span { color: #8dd9ff; }
-.porte-contenu p { min-height: 78px; font-size: 17px; line-height: 1.5; color: #f0f5fc; }
-.porte-bouton { display: flex; justify-content: center; align-items: center; min-height: 54px; margin-top: 22px; padding: 12px 16px; border-radius: 30px; background: #ffcc00; color: #082d45; font-weight: 800; text-align: center; }
-.porte-ados .porte-bouton { background: #e4f4ff; }
-.choix-signature { margin-top: 28px; text-align: center; font-size: 14px; color: #c2d9ec; }
+.porte-contenu h2 { margin: 30px 0 24px; font-family: 'Nunito', sans-serif; font-weight: 800; line-height: 1; letter-spacing: -.045em; }
+.porte-contenu h2 small { display: block; margin-bottom: 16px; font-size: 24px; letter-spacing: -.02em; }
+.porte-contenu h2 span { display: block; font-size: clamp(54px, 6.5vw, 108px); }
+.porte-kids h2 span { font-size: clamp(80px, 10vw, 160px); }
+.porte-contenu p { max-width: 390px; font-size: 18px; line-height: 1.6; }
+.porte-bouton { display: inline-flex; align-items: center; justify-content: center; min-height: 54px; margin-top: 32px; padding: 14px 24px; border: 2px solid currentColor; border-radius: 0; font-weight: 800; transition: background-color .2s, color .2s; }
+.porte-kids:hover .porte-bouton { background: #082d51; color: #ffce32; border-color: #082d51; }
+.porte-ados:hover .porte-bouton { background: white; color: #0b3c65; border-color: white; }
 .univers-switch { position: absolute; top: 96px; left: 0; right: 0; z-index: 30; padding: 10px 0; background: #062746; color: white; font-size: 14px; }
 .univers-switch a { color: #ffdc65; text-decoration: underline; text-underline-offset: 4px; }
 .univers-kids { background: #fffaf0; }
@@ -63,13 +61,20 @@
 .univers-kids .univers-switch { background: #20524b; }
 .univers-kids main > section:first-child, .univers-ados main > section:first-child { padding-top: 190px; }
 @media (max-width: 767px) {
-  .choix-univers { padding-top: 125px; }
-  .univers-portes { grid-template-columns: 1fr; gap: 20px; }
-  .univers-porte { min-height: 410px; }
-  .porte-contenu { padding: 26px; }
-  .porte-contenu p { min-height: 0; }
+  .layout-portail .header-portail > .conteneur { height: 72px; padding-inline: 22px; }
+  .univers-portes { grid-template-columns: 1fr; grid-template-rows: 1fr 1fr; min-height: calc(100svh - 72px); }
+  .univers-porte { padding: 28px 24px; }
+  .porte-contenu { max-width: none; }
+  .porte-repere { font-size: 12px; }
+  .porte-repere svg { width: 18px; height: 18px; }
+  .porte-contenu h2 { margin: 16px 0 12px; }
+  .porte-contenu h2 small { margin-bottom: 7px; font-size: 18px; }
+  .porte-contenu h2 span, .porte-kids h2 span { font-size: 42px; }
+  .porte-contenu h2 br { display: none; }
+  .porte-contenu p { font-size: 16px; line-height: 1.45; max-width: 350px; }
+  .porte-bouton { min-height: 46px; margin-top: 18px; padding: 10px 18px; font-size: 15px; }
 }
-@media (prefers-reduced-motion: reduce) { .univers-porte, .univers-porte > img { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .porte-bouton { transition: none; } }
 .philosophie-surtitre { display: flex; align-items: center; justify-content: center; gap: clamp(12px, 3vw, 24px); margin-bottom: 20px; color: white; font-family: 'Nunito', sans-serif; font-size: clamp(22px, 3.5vw, 34px); font-weight: 800; line-height: 1.2; text-align: center; }
 .philosophie-surtitre::before, .philosophie-surtitre::after { content: ''; flex: 0 1 70px; min-width: 24px; height: 6px; border-radius: 999px; background: #ffcc00; }
 .site-header-accueil { background: linear-gradient(110deg, #042544, #083e6b); border-bottom: 1px solid #2783b966; }

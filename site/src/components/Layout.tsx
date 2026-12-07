@@ -21,6 +21,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
     ? liensCommuns.map(l => ({ ...l, to: univers.lien(l.to) }))
     : [{ to: "/kids", label: "SmartClub Kids" }, { to: "/college-lycee", label: "Collège & Lycée" }, { to: "/contact", label: "Contact" }];
   const inscription = univers.lien("/inscription");
+  const accueil = pathname === "/";
   const surImage = true; // toutes les pages commencent par une image ou un fond foncé
 
   useEffect(() => { setOuvert(false); window.scrollTo(0, 0); trackPage(pathname); }, [pathname]);
@@ -28,10 +29,10 @@ export function Layout({ children }: { children: React.ReactNode }) {
   const txt = surImage ? "text-white" : "text-encre";
 
   return (
-    <div className={`flex min-h-screen flex-col ${univers.actif ? (univers.kids ? "univers-kids" : "univers-ados") : ""}`}>
+    <div className={`flex min-h-screen flex-col ${accueil ? "layout-portail" : ""} ${univers.actif ? (univers.kids ? "univers-kids" : "univers-ados") : ""}`}>
       <a href="#contenu" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 btn-primaire">Aller au contenu</a>
 
-      <header className={`site-header ${pathname === "/" ? "site-header-accueil" : ""} ${surImage ? "absolute inset-x-0 top-0" : "relative"} z-40 ${txt}`}>
+      <header className={`site-header ${accueil ? "header-portail" : ""} ${pathname === "/" ? "site-header-accueil" : ""} ${surImage ? "absolute inset-x-0 top-0" : "relative"} z-40 ${txt}`}>
         <div className="conteneur flex h-24 items-center justify-between">
           <Link to={univers.base || "/"} aria-label={univers.actif ? univers.nom : "SmartClub – accueil"}><Logo clair={surImage} />{univers.actif && <span className="mt-1 block text-sm font-extrabold text-corail">{univers.kids ? "Kids" : "Collège & Lycée"}</span>}</Link>
           <nav className="hidden items-center gap-8 lg:flex">
@@ -62,7 +63,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
       {univers.actif && <div className="univers-switch"><div className="conteneur flex flex-wrap items-center justify-between gap-2"><span>{univers.nom}</span><Link to="/">Changer d’univers</Link></div></div>}
       <main id="contenu" className="flex-1">{children}</main>
 
-      <footer className="mt-24 border-t-8 border-corail bg-encre text-white">
+      {!accueil && <footer className="mt-24 border-t-8 border-corail bg-encre text-white">
         <div className="conteneur grid gap-10 py-16 md:grid-cols-[1.4fr_1fr_1fr]">
           <div>
             <Logo clair />
@@ -86,7 +87,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <div className="border-t border-white/10">
           <p className="conteneur py-5 text-sm text-white/40">© {new Date().getFullYear()} SmartClub · Soutien scolaire à Tahiti</p>
         </div>
-      </footer>
+      </footer>}
     </div>
   );
 }
